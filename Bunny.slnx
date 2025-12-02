@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Bunny/Bunny.vcxproj" Id="5eeb2c5c-ad68-49a9-8e51-a70b4c38e3f6" />
+</Solution>
